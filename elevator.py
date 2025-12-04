@@ -7,9 +7,11 @@ class Elevator:
 
     def show(self):
         print("")
-        print("v1|")
-        print("  |")
-        print("  |")
-        print("^6|[1]")
-        print("v1|")
-        print("^6|")
+        print("8:   v| ")
+        print("7:   v| ")
+        print("6:   v| ")
+        print("5:    | ")
+        print("4:    | ")
+        print("3:  ^ | ")
+        print("2:   v| ")
+        print("1:  ^ | []")
